@@ -20,31 +20,28 @@ export default function Home() {
   const [showNextSection, setShowNextSection] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
-  if (isLoading) {
-    return (
-      <div style={{ width: "100vw", height: "100vh" }}>
-        <CustomCursor />
-        {/* <PortfolioLoader
-          onComplete={() => setIsLoading(false)}
-          showNextSection={showNextSection}
-          setShowNextSection={setShowNextSection}
-        /> */}
-        <PortfolioLoaderNew
-          onComplete={() => setIsLoading(false)}
-          setShowNextSection={setShowNextSection}
-        />
-      </div>
-    );
-  }
-
   return (
     <>
-      {showNextSection && (
-        <>
-          {/* <CustomCursor /> */}
-          <AnimatedBackground type="neural" />
-          <Homepage showNextSection={showNextSection} />
-        </>
+      <CustomCursor />
+      {isLoading ? (
+        <div style={{ width: "100vw", height: "100vh" }}>
+          {/* <PortfolioLoader
+            onComplete={() => setIsLoading(false)}
+            showNextSection={showNextSection}
+            setShowNextSection={setShowNextSection}
+          /> */}
+          <PortfolioLoaderNew
+            onComplete={() => setIsLoading(false)}
+            setShowNextSection={setShowNextSection}
+          />
+        </div>
+      ) : (
+        showNextSection && (
+          <>
+            <AnimatedBackground type="neural" />
+            <Homepage showNextSection={showNextSection} />
+          </>
+        )
       )}
     </>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Zap, Target, Sparkles } from "lucide-react";
+import { Network, ShieldCheck, Brain } from "lucide-react";
 import { useEffect, useState, useRef } from "react";
 
 export default function AboutSection() {
@@ -31,16 +31,19 @@ export default function AboutSection() {
 
   const passions = [
     {
-      icon: <Zap className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
-      title: "Lightning Fast Applications",
+      icon: <Network className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
+      title: "Scalable Systems",
+      description: "Engineering for growth and increasing demand.",
     },
     {
-      icon: <Target className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
-      title: "Pixel Perfect Designs",
+      icon: <ShieldCheck className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
+      title: "Reliable Architecture",
+      description: "Building resilient and maintainable software.",
     },
     {
-      icon: <Sparkles className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
-      title: "Delightful UX",
+      icon: <Brain className="w-6 h-6 sm:w-7 sm:h-7 lg:w-8 lg:h-8" />,
+      title: "Engineering Fundamentals",
+      description: "Understanding the principles behind technology.",
     },
   ];
 
@@ -107,18 +110,31 @@ export default function AboutSection() {
 
             {/* Responsive Paragraphs */}
             <p
-              className={`text-sm sm:text-base lg:text-[17px] pb-2 leading-relaxed transition-all duration-2000 ease-out ${
+              className={`text-sm sm:text-base lg:text-[17px] leading-relaxed transition-all duration-2000 ease-out ${
                 isVisible
                   ? "opacity-100 translate-y-0"
                   : "opacity-0 translate-y-20"
               }`}
               style={{ transitionDelay: "1.4s" }}
             >
-              I'm Oluwafemi Onadokun, a Full-Stack Software Engineer focused on
-              building fintech products, backend systems, APIs, dashboards, and
-              distributed workflows. I have worked on core banking, digital
-              banking, and real estate platforms, and I enjoy building systems
-              that solve real operational problems.
+              I&apos;m Oluwafemi Onadokun, a Computer Science graduate and
+              Full-Stack Software Engineer with a strong interest in backend
+              engineering, system design, and distributed systems.
+            </p>
+
+            <p
+              className={`text-sm sm:text-base lg:text-[17px] leading-relaxed transition-all duration-2000 ease-out ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-20"
+              }`}
+              style={{ transitionDelay: "1.7s" }}
+            >
+              I have experience building software across fintech, core banking,
+              digital banking, real estate, and governance, risk and compliance.
+              I enjoy solving real-world problems through software, with
+              particular attention to performance, scalability, reliability, and
+              maintainability.
             </p>
 
             <p
@@ -129,15 +145,12 @@ export default function AboutSection() {
               }`}
               style={{ transitionDelay: "2.0s" }}
             >
-              I work across the frontend, backend, and mobile ecosystem using
-              technologies such as React, Next.js, React Native, Node.js,
-              NestJS, PostgreSQL, Redis, and Docker. I particularly enjoy
-              working on realtime systems, asynchronous processing, API
-              architecture, and infrastructure-focused problem solving.<br></br> <br></br>
-              Previously at TECHSERVICES, I contributed to enterprise
-              applications including a core banking system and a digital
-              banking platform built for secure and scalable financial
-              operations.
+              My journey in software engineering started with frontend
+              development and has gradually evolved into a deeper interest in
+              how systems work behind the scenes. I enjoy exploring API
+              architecture, asynchronous processing, caching, message queues,
+              real-time communication, and the challenges of building
+              distributed systems.
             </p>
 
             <p
@@ -146,25 +159,51 @@ export default function AboutSection() {
                   ? "opacity-100 translate-y-0"
                   : "opacity-0 translate-y-20"
               }`}
-              style={{ transitionDelay: "2.6s" }}
+              style={{ transitionDelay: "2.3s" }}
             >
-              Beyond development, I actively study system design, backend
-              engineering, and data structures & algorithms to deepen my
-              understanding of modern scalable systems.
+              Beyond building applications, I actively study computer science
+              fundamentals, software architecture, and infrastructure. I believe
+              that being a good software engineer goes beyond knowing how to use
+              technologies; it requires understanding why things work, the
+              trade-offs behind engineering decisions, and how to build systems
+              that can withstand real-world demands.
+            </p>
+
+            <p
+              className={`text-sm sm:text-base lg:text-[17px] leading-relaxed transition-all duration-2000 ease-out ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-20"
+              }`}
+              style={{ transitionDelay: "2.5s" }}
+            >
+              I am also passionate about developer communities, sharing
+              knowledge, and helping others grow through technology.
+            </p>
+
+            <p
+              className={`text-sm sm:text-base lg:text-[17px] leading-relaxed transition-all duration-2000 ease-out ${
+                isVisible
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-20"
+              }`}
+              style={{ transitionDelay: "2.7s" }}
+            >
+              I believe code can change the world.
             </p>
 
             {/* Responsive Passion Cards */}
-            <div className="flex gap-4 pt-4 flex-wrap lg:flex-nowrap">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-4">
               {passions.map((passion, index) => (
                 <div
                   key={index}
-                  className={`bg-white/5 backdrop-blur-sm w-[300px] md:w-[200px] rounded-xl p-4 py-4 border border-white/10 hover:bg-white/10 transition-all duration-1200 ease-out group hover:scale-105 hover:-translate-y-2 hover:shadow-2xl ${
+                  className={`bg-white/5 backdrop-blur-sm w-full rounded-xl p-4 py-4 border border-white/10 hover:bg-white/10 transition-all duration-1200 ease-out group hover:scale-105 hover:-translate-y-2 hover:shadow-2xl ${
                     isVisible
                       ? "opacity-100 translate-y-0 rotate-0"
                       : "opacity-0 translate-y-32 rotate-12"
                   }`}
                   style={{
-                    transitionDelay: `${2.6 + index * 0.4}s`,
+                    transitionDelay: `${2.8 + index * 0.2}s`,
                     transformOrigin: "bottom center",
                   }}
                 >
@@ -176,6 +215,9 @@ export default function AboutSection() {
                       <h4 className="font-bold text-base sm:text-lg mb-1 group-hover:text-white transition-colors duration-300 leading-tight">
                         {passion.title}
                       </h4>
+                      <p className="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        {passion.description}
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -206,11 +248,11 @@ export default function AboutSection() {
                 {/* Main image container */}
                 <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-2 border border-white/20">
                   <Image
-                    src="/images/femi.jpg"
+                    src="/images/femi-about.jpg"
                     alt="Onadokun Oluwafemi - Full Stack Developer"
-                    width={300}
-                    height={400}
-                    className="rounded-lg object-cover w-full h-[280px] sm:h-[350px] lg:h-[400px] grayscale group-hover:grayscale-0 group-hover:-translate-y-2 group-hover:-translate-x-2 transition-all duration-500 ease-out group-hover:scale-105"
+                    width={682}
+                    height={1024}
+                    className="rounded-lg object-cover object-center w-full h-[280px] sm:h-[350px] lg:h-[400px] grayscale group-hover:grayscale-0 group-hover:-translate-y-2 group-hover:-translate-x-2 transition-all duration-500 ease-out group-hover:scale-105"
                   />
                 </div>
 

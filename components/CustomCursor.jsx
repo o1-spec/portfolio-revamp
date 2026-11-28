@@ -97,6 +97,12 @@ const CustomCursor = () => {
       </div>
       
       <style jsx global>{`
+        *,
+        *::before,
+        *::after {
+          cursor: none !important;
+        }
+
         @keyframes cursorClickRing {
           0% {
             transform: translate(-50%, -50%) scale(0.5);
