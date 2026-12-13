@@ -202,7 +202,7 @@ const LeetCodeIcon = ({ size = 18, ...props }) => (
 
   const downloadCV = (type = "fullstack") => {
     let fileName = "Oluwafemi_Onadokun_CV";
-    let filePath = "/Onadokun Oluwafemi cv.pdf";
+    let filePath = "/Onadokun-Oluwafemi-CV.pdf";
 
     if (type === "frontend") {
       fileName = "Oluwafemi_Onadokun_CV_Frontend";

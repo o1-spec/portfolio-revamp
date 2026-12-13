@@ -99,7 +99,7 @@ export default function ProjectCard({ project, index = 0, reverse = false }) {
           >
             {!isMobileProject && (
               <div
-                className={`absolute inset-0 bg-gradient-to-br from-blue-900/20 to-purple-900/20 transition-opacity duration-500 z-10 ${
+                className={`absolute inset-0 bg-gradient-to-br from-blue-900/20 to-purple-900/20 transition-opacity duration-500 z-10 pointer-events-none ${
                   isHovered ? "opacity-20" : "opacity-60"
                 }`}
               />
@@ -182,8 +182,14 @@ export default function ProjectCard({ project, index = 0, reverse = false }) {
             {/* Accordion Toggle Icon with improved styling */}
             {images.length > 1 && !isMobileProject && (
               <motion.button
-                onClick={() => setShowAllImages(!showAllImages)}
-                className="absolute bottom-4 right-4 bg-black/60 backdrop-blur-sm text-white p-2 rounded-full hover:bg-black/80 transition-all duration-300 z-20 shadow-lg border border-white/20"
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowAllImages((prev) => !prev);
+                }}
+                className={`absolute bottom-4 ${
+                  reverse ? "right-4" : "left-4"
+                } bg-black/60 backdrop-blur-sm text-white p-2 rounded-full hover:bg-black/80 transition-all duration-300 z-30 shadow-lg border border-white/20`}
                 aria-label="Toggle more images"
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}

@@ -10,6 +10,29 @@ export default function ProjectsSection() {
 
   const featuredProjects = [
     {
+      title: "OutsideNG",
+      description:
+        "A Nigerian event discovery platform that helps users find concerts, festivals, nightlife, cultural experiences, and free events across multiple cities. Features advanced event filtering, location-based discovery, ticketing links, and a dedicated administrative dashboard for event curation, verification, and management.",
+      images: [
+        "/images/outsideng1.png",
+        "/images/outsideng2.png",
+        "/images/outsideng3.png",
+        "/images/outsideng4.png",
+      ],
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Supabase",
+        "JWT",
+        "Nodemailer",
+        "Vercel",
+      ],
+      github: "",
+      external: "https://outsideng.ng/",
+    },
+    {
       title: "NanoURL",
       description:
         "A high-performance URL shortening and analytics platform featuring instant redirection, custom aliases, click analytics, and Redis caching. Built to handle low-latency URL resolution, rate limiting, and real-time click tracking at scale.",
