@@ -248,11 +248,11 @@ export default function AboutSection() {
                 {/* Main image container */}
                 <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-2 border border-white/20">
                   <Image
-                    src="/images/femi-about.jpg"
+                    src="/images/avatar-2.jpeg"
                     alt="Onadokun Oluwafemi - Full Stack Developer"
-                    width={682}
-                    height={1024}
-                    className="rounded-lg object-cover object-center w-full h-[280px] sm:h-[350px] lg:h-[400px] grayscale group-hover:grayscale-0 group-hover:-translate-y-2 group-hover:-translate-x-2 transition-all duration-500 ease-out group-hover:scale-105"
+                    width={810}
+                    height={1080}
+                    className="rounded-lg object-cover object-[center_45%] w-full h-[280px] sm:h-[350px] lg:h-[400px] grayscale group-hover:grayscale-0 group-hover:-translate-y-2 group-hover:-translate-x-2 transition-all duration-500 ease-out group-hover:scale-105"
                   />
                 </div>
 
